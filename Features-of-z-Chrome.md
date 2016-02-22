@@ -1,0 +1,2 @@
+- z-Secret : Deleting history of current tab, Closing the tab, Opening a secret tab using url of the tab
+- z-TabSearch : Parsing all tab's DOM and finding string that user want to find and changing current tab
